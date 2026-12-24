@@ -7,4 +7,5 @@ add_executable(LeetCode main.cpp
         sort/InsertionSort.cpp
         sort/ShellSort.cpp
         sort/SelectionSort.cpp
-        sort/BubbleSort.cpp)
+        sort/BubbleSort.cpp
+        sort/OddEvenSort.cpp)
