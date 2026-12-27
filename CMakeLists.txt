@@ -8,4 +8,6 @@ add_executable(LeetCode main.cpp
         sort/ShellSort.cpp
         sort/SelectionSort.cpp
         sort/BubbleSort.cpp
-        sort/OddEvenSort.cpp)
+        sort/OddEvenSort.cpp
+        sort/QuickSort.cpp
+        sort/ParallelShellSort.cpp)
